@@ -196,6 +196,7 @@ const socialLinks = {
   linkedin: "https://www.linkedin.com/in/sunday-solomon-4a927527a",
   facebook: "https://www.facebook.com/profile.php?id=61595014437250",
   email: "sundaysolomoneleojo@gmail.com",
+  whatsapp: "https://wa.me/2349057971912",
 };
 
 export default function Home() {
@@ -236,8 +237,8 @@ export default function Home() {
               <p className="profile-label">Solomon Sunday Ele-ojo</p>
             </div>
           </div>
-          <h1>AI-Powered Software <span>Developer.</span></h1>
-          <p className="hero-subtitle">Full-Stack Web & Mobile Developer | Data Scientist</p>
+          <h1>Software Engineering <span>with AI &amp; Data.</span></h1>
+          <p className="hero-subtitle">Full-Stack Software Developer | AI &amp; Data Science Practitioner</p>
           <p className="hero-text">
             I design and build business websites, e-commerce platforms, custom web systems,
             mobile applications, AI prototypes and data-driven solutions that solve practical problems.
@@ -251,6 +252,7 @@ export default function Home() {
             <a href={socialLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
             <a href={socialLinks.facebook} target="_blank" rel="noreferrer">Facebook ↗</a>
             <a href={`mailto:${socialLinks.email}`}>Email ↗</a>
+            <a href={socialLinks.whatsapp} target="_blank" rel="noreferrer">WhatsApp ↗</a>
           </div>
         </div>
         <div className="hero-card">
@@ -273,7 +275,7 @@ export default function Home() {
       <section id="about" className="section">
         <div className="section-heading">
           <p className="eyebrow">ABOUT ME</p>
-          <h2>Technology built with purpose.</h2>
+          <h2>Professional profile.</h2>
         </div>
         <div className="about-grid">
           <div>
@@ -305,7 +307,7 @@ export default function Home() {
       <section id="skills" className="section section-dark">
         <div className="section-heading">
           <p className="eyebrow">TECHNICAL SKILLS</p>
-          <h2>Tools and technologies.</h2>
+          <h2>Technical expertise.</h2>
         </div>
         <div className="skills-grid">
           {skills.map((skill) => <div className="skill" key={skill}>{skill}</div>)}
@@ -315,7 +317,7 @@ export default function Home() {
       <section id="projects" className="section">
         <div className="section-heading">
           <p className="eyebrow">2026 PROJECT PORTFOLIO</p>
-          <h2>Selected work and experiments.</h2>
+          <h2>Selected projects &amp; technical work.</h2>
           <p>
             A broader view of my 2026 work. Project labels distinguish deployed components,
             active development, prototypes, and learning projects.
@@ -348,7 +350,7 @@ export default function Home() {
       <section id="services" className="section section-dark">
         <div className="section-heading">
           <p className="eyebrow">SERVICES</p>
-          <h2>Digital solutions for real needs.</h2>
+          <h2>Services &amp; capabilities.</h2>
           <p>From a business website to a custom application, I can help take an idea into a working product.</p>
         </div>
         <div className="services-grid">
@@ -365,7 +367,7 @@ export default function Home() {
       <section className="section experience-section">
         <div className="section-heading">
           <p className="eyebrow">BACKGROUND</p>
-          <h2>Science, engineering and software.</h2>
+          <h2>Professional background.</h2>
         </div>
         <div className="timeline">
           <div className="timeline-item">
@@ -394,17 +396,19 @@ export default function Home() {
       <section id="contact" className="contact-section">
         <div className="contact-content">
           <p className="eyebrow">LET&apos;S WORK TOGETHER</p>
-          <h2>Have a business need or an idea?<br />Let&apos;s build it.</h2>
+          <h2>Let&apos;s create something impactful.</h2>
           <p>
             Contact me about a business website, online store, custom management system,
             mobile app, AI solution, data project or technical collaboration.
           </p>
           <a href={`mailto:${socialLinks.email}`} className="button primary">Start a Conversation</a>
+          <a href={socialLinks.whatsapp} className="button secondary whatsapp-button" target="_blank" rel="noreferrer">Chat on WhatsApp · 09057971912</a>
           <div className="contact-links">
             <a href={`mailto:${socialLinks.email}`}>{socialLinks.email}</a>
             <a href={socialLinks.github} target="_blank" rel="noreferrer">GitHub</a>
             <a href={socialLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
             <a href={socialLinks.facebook} target="_blank" rel="noreferrer">Facebook</a>
+            <a href={socialLinks.whatsapp} target="_blank" rel="noreferrer">WhatsApp: 09057971912</a>
           </div>
         </div>
       </section>
