@@ -1282,8 +1282,8 @@ footer {
 }
 
 .profile-image-wrapper {
-  width: 152px;
-  height: 152px;
+  width: 250px;
+  height: 250px;
 }
 
 .profile-name-marquee {
@@ -1319,8 +1319,8 @@ footer {
   }
 
   .profile-image-wrapper {
-    width: 128px;
-    height: 128px;
+    width: 210px;
+    height: 210px;
   }
 
   .profile-name-marquee {
