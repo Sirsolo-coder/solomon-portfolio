@@ -232,10 +232,10 @@ export default function Home() {
             <div className="profile-image-wrapper">
               <img src="/profile-picture.jpg" alt="Solomon Sunday Ele-ojo" className="profile-image" />
             </div>
-            <div>
-              <p className="eyebrow">AI • SOFTWARE • DATA</p>
-              <p className="profile-label">Solomon Sunday Ele-ojo</p>
+            <div className="profile-name-marquee" aria-label="Solomon Sunday Ele-ojo">
+              <span aria-hidden="true">Solomon Sunday Ele-ojo</span>
             </div>
+            <p className="eyebrow">AI • SOFTWARE • DATA</p>
           </div>
           <h1>Software Engineering <span>with AI &amp; Data.</span></h1>
           <p className="hero-subtitle">Full-Stack Software Developer | AI &amp; Data Science Practitioner</p>
