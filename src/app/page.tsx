@@ -4,110 +4,202 @@ import { useState } from "react";
 
 const projects = [
   {
-    title: "Levetor Hub",
-    category: "Full-Stack E-Commerce",
+    title: "Experience Technologies Management System",
+    category: "Client Project • Business Management",
     description:
-      "Full-stack e-commerce platform with product management, customer authentication, orders, Paystack payment integration, Firebase notifications and an administrative backend.",
-    tags: ["Flask", "Python", "Paystack", "Firebase"],
+      "A repair-business management platform built around the full device-repair lifecycle, including customer intake, repair tracking, technician workflows, multi-branch operations, inventory, spare parts, role-based access and business reporting. Built with a Next.js frontend, Flask backend and Supabase PostgreSQL.",
+    tags: ["Next.js", "TypeScript", "Flask", "PostgreSQL", "Supabase", "RBAC"],
+    link: "#contact",
+    available: false,
+    status: "Client system • active development",
+  },
+  {
+    title: "Levetor Hub — E-Commerce Platform",
+    category: "Full-Stack Web & Backend",
+    description:
+      "An e-commerce platform with product catalogue, customer registration and login, cart and order workflows, payment initialization and verification with Paystack, Firebase notifications and administration features.",
+    tags: ["Python", "Flask", "REST API", "Paystack", "Firebase"],
     link: "https://github.com/Sirsolo-coder/levetor-hub",
     available: true,
+    status: "Backend deployed",
   },
   {
     title: "Levetor Hub Mobile",
-    category: "Flutter Mobile App",
+    category: "Flutter Android Application",
     description:
-      "Flutter mobile shopping application connected to the Levetor Hub backend, featuring products, cart, authentication, orders and customer account management.",
-    tags: ["Flutter", "Dart", "REST API", "Android"],
+      "A Flutter shopping app connected to the Levetor Hub API, with product browsing, cart, product details, customer authentication, order history and account features. Android builds were generated and tested on a physical device.",
+    tags: ["Flutter", "Dart", "Android", "REST API", "Firebase"],
     link: "https://github.com/Sirsolo-coder/levetor-hub-mobile",
     available: true,
+    status: "Android build tested",
   },
   {
-    title: "AI Solar Power System Estimator",
-    category: "AI & Renewable Energy",
+    title: "Technovate Global Solutions Website",
+    category: "Company Website • Digital Services",
     description:
-      "AI-powered solar estimation solution designed to help users estimate solar system requirements and generate professional system reports.",
-    tags: ["Python", "Flask", "AI", "ReportLab"],
-    link: "#",
+      "A company website for Technovate Global Solutions Limited, presenting software and AI development, data science and IT consulting, solar and electrical services, and procurement and supply. Includes a project portfolio and service-focused content.",
+    tags: ["Next.js", "TypeScript", "Tailwind CSS", "Responsive Design"],
+    link: "#contact",
     available: false,
+    status: "Company project",
   },
   {
-    title: "Physics Solutions AI Calculator",
-    category: "AI & Education",
+    title: "XSPay-Go",
+    category: "Marketplace & Digital Services",
     description:
-      "AI-assisted physics problem-solving application designed to support students and learners with calculations and explanations.",
-    tags: ["Python", "AI", "Hugging Face", "Flask"],
-    link: "#",
+      "A mobile and backend product concept that evolved toward a marketplace connecting customers with reliable stores and service providers. The product direction prioritizes dependable listings and service discovery rather than an unverified live-wallet model.",
+    tags: ["Flutter", "Python", "Flask", "REST API", "Marketplace"],
+    link: "#contact",
     available: false,
+    status: "In development",
+  },
+  {
+    title: "ClerkMate",
+    category: "Offline-First Mobile Application",
+    description:
+      "An Android-first Flutter application designed to help clinical students organize clinical postings and logbook records offline, with local data storage and PIN-protected access.",
+    tags: ["Flutter", "Dart", "SQLite", "Offline-First", "Android"],
+    link: "#contact",
+    available: false,
+    status: "In development",
   },
   {
     title: "NexBot AI Voice Companion",
-    category: "Conversational AI",
+    category: "Conversational AI Prototype",
     description:
-      "AI voice companion built to demonstrate conversational AI, voice interaction and modern AI application development.",
+      "A voice-oriented AI companion prototype demonstrating conversational interaction and an accessible interface, built with Python, Gradio and Hugging Face.",
     tags: ["Python", "Gradio", "Hugging Face", "AI"],
-    link: "#",
+    link: "#contact",
     available: false,
+    status: "Prototype",
+  },
+  {
+    title: "Physics Solutions AI Calculator",
+    category: "AI • Education",
+    description:
+      "An AI-assisted physics learning and calculation concept intended to help learners work through physics problems and understand solution steps.",
+    tags: ["Python", "AI", "Physics", "Problem Solving"],
+    link: "#contact",
+    available: false,
+    status: "Project",
+  },
+  {
+    title: "AI Solar Power System Estimator",
+    category: "Software • Renewable Energy",
+    description:
+      "A Flask-based solar system estimation tool designed to guide users through power requirements and component sizing, with professional PDF report generation.",
+    tags: ["Python", "Flask", "Solar Energy", "ReportLab"],
+    link: "#contact",
+    available: false,
+    status: "Project",
+  },
+  {
+    title: "Data Analytics & Business Dashboards",
+    category: "Data Science • Analytics",
+    description:
+      "Hands-on analytics work covering supermarket sales, customer churn, student performance, data cleaning, exploratory analysis, reporting and dashboard development.",
+    tags: ["Python", "Pandas", "SQL", "Excel", "Power BI"],
+    link: "#contact",
+    available: false,
+    status: "Analytics projects",
   },
   {
     title: "Wildlife Conservation Computer Vision",
-    category: "Computer Vision",
+    category: "Applied AI • Computer Vision",
     description:
-      "Computer vision project focused on wildlife conservation in Côte d'Ivoire, developed as part of an applied AI learning project.",
-    tags: ["Computer Vision", "Python", "TensorFlow", "AI"],
-    link: "#",
+      "An applied computer-vision learning project exploring image classification for a wildlife-conservation use case focused on Côte d'Ivoire.",
+    tags: ["Python", "Computer Vision", "TensorFlow", "Image Classification"],
+    link: "#contact",
     available: false,
+    status: "Learning project",
+  },
+  {
+    title: "Applied AI Lab Projects",
+    category: "AI • Practical Learning",
+    description:
+      "Practical applied-AI exercises including computer-vision work, a sea-creatures image-classification task, and analysis/reporting exercises such as supermarket and churn insights.",
+    tags: ["Python", "AI/ML", "Computer Vision", "Data Analysis"],
+    link: "#contact",
+    available: false,
+    status: "Training & practice",
   },
 ];
 
 const skills = [
   "Python",
   "Flask",
+  "Next.js",
+  "React",
+  "TypeScript",
+  "JavaScript",
   "Flutter",
   "Dart",
-  "JavaScript",
-  "TypeScript",
   "SQL",
+  "PostgreSQL",
+  "Supabase",
   "Firebase",
   "REST APIs",
+  "Authentication & RBAC",
   "Paystack",
   "Pandas",
   "NumPy",
   "Power BI",
+  "Excel",
   "Git & GitHub",
   "AI / Machine Learning",
+  "Computer Vision",
   "Data Analysis",
+  "ReportLab",
 ];
 
 const services = [
   {
     number: "01",
-    title: "Web Development",
+    title: "Business Websites",
     description:
-      "Modern, responsive websites and full-stack web applications for businesses, organizations and individuals.",
+      "Professional, responsive websites that explain your services, build trust and help customers contact your business.",
   },
   {
     number: "02",
-    title: "Mobile App Development",
+    title: "E-Commerce Websites",
     description:
-      "Cross-platform Flutter applications with authentication, APIs, databases, payments and modern user interfaces.",
+      "Online stores with product catalogues, customer accounts, order workflows and payment-provider integration.",
   },
   {
     number: "03",
-    title: "AI Solutions",
+    title: "Custom Web Applications",
     description:
-      "AI-powered tools, intelligent assistants, automation and practical machine-learning applications.",
+      "Business dashboards, management systems, portals, APIs, databases and role-based workflows built around your operations.",
   },
   {
     number: "04",
+    title: "Mobile App Development",
+    description:
+      "Flutter applications for Android and cross-platform use, connected to secure backend services and APIs.",
+  },
+  {
+    number: "05",
+    title: "AI & Automation",
+    description:
+      "Practical AI prototypes, intelligent assistants, computer-vision experiments and workflow automation.",
+  },
+  {
+    number: "06",
     title: "Data Analytics",
     description:
-      "Data cleaning, analysis, visualization and business insights using Python, SQL, Excel and Power BI.",
+      "Data preparation, exploratory analysis, visualization and business reporting using Python, SQL, Excel and Power BI.",
   },
 ];
 
+const socialLinks = {
+  github: "https://github.com/Sirsolo-coder",
+  linkedin: "https://www.linkedin.com/in/sunday-solomon-4a927527a",
+  facebook: "https://www.facebook.com/profile.php?id=61595014437250",
+  email: "sundaysolomoneleojo@gmail.com",
+};
+
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
-
   const closeMenu = () => setMenuOpen(false);
 
   return (
@@ -116,7 +208,6 @@ export default function Home() {
         <a href="#home" className="logo" onClick={closeMenu}>
           Solomon<span>.</span>
         </a>
-
         <button
           className="menu-button"
           onClick={() => setMenuOpen(!menuOpen)}
@@ -125,26 +216,12 @@ export default function Home() {
         >
           {menuOpen ? "×" : "☰"}
         </button>
-
         <div className={`nav-links ${menuOpen ? "open" : ""}`}>
-          <a href="#home" onClick={closeMenu}>
-            Home
-          </a>
-          <a href="#about" onClick={closeMenu}>
-            About
-          </a>
-          <a href="#skills" onClick={closeMenu}>
-            Skills
-          </a>
-          <a href="#projects" onClick={closeMenu}>
-            Projects
-          </a>
-          <a href="#services" onClick={closeMenu}>
-            Services
-          </a>
-          <a href="#contact" onClick={closeMenu}>
-            Contact
-          </a>
+          {["Home", "About", "Skills", "Projects", "Services", "Contact"].map((item) => (
+            <a key={item} href={`#${item.toLowerCase()}`} onClick={closeMenu}>
+              {item}
+            </a>
+          ))}
         </div>
       </nav>
 
@@ -152,87 +229,42 @@ export default function Home() {
         <div className="hero-content">
           <div className="hero-profile">
             <div className="profile-image-wrapper">
-              <img
-                src="/profile-picture.jpg"
-                alt="Solomon Sunday Ele-ojo"
-                className="profile-image"
-              />
+              <img src="/profile-picture.jpg" alt="Solomon Sunday Ele-ojo" className="profile-image" />
             </div>
-
             <div>
               <p className="eyebrow">AI • SOFTWARE • DATA</p>
-              <p className="profile-label">
-                Solomon Sunday Ele-ojo
-              </p>
+              <p className="profile-label">Solomon Sunday Ele-ojo</p>
             </div>
           </div>
-
-          <h1>
-            AI-Powered Software
-            <span>Developer.</span>
-          </h1>
-
-          <p className="hero-subtitle">
-            Full-Stack Web & Mobile Developer | Data Scientist
-          </p>
-
+          <h1>AI-Powered Software <span>Developer.</span></h1>
+          <p className="hero-subtitle">Full-Stack Web & Mobile Developer | Data Scientist</p>
           <p className="hero-text">
-            I build practical software solutions that combine artificial
-            intelligence, modern web and mobile technologies, backend systems,
-            data analytics and automation to solve real-world problems.
+            I design and build business websites, e-commerce platforms, custom web systems,
+            mobile applications, AI prototypes and data-driven solutions that solve practical problems.
           </p>
-
           <div className="hero-buttons">
-            <a href="#projects" className="button primary">
-              View My Projects
-            </a>
-
-            <a href="#contact" className="button secondary">
-              Hire Me
-            </a>
+            <a href="#projects" className="button primary">Explore My Work</a>
+            <a href="#contact" className="button secondary">Work With Me</a>
           </div>
-
           <div className="social-links">
-            <a
-              href="https://github.com/Sirsolo-coder"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub ↗
-            </a>
-
-            <a
-              href="https://linkedin.com/in/sunday-solomon-ele-ojo-569688380"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn ↗
-            </a>
-
-            <a href="mailto:sundaysolomoneleojo@gmail.com">
-              Email ↗
-            </a>
+            <a href={socialLinks.github} target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a href={socialLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a href={socialLinks.facebook} target="_blank" rel="noreferrer">Facebook ↗</a>
+            <a href={`mailto:${socialLinks.email}`}>Email ↗</a>
           </div>
         </div>
-
         <div className="hero-card">
           <div className="code-window">
-            <div className="window-top" aria-hidden="true">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-
+            <div className="window-top" aria-hidden="true"><span></span><span></span><span></span></div>
             <pre>{`const developer = {
   name: "Solomon Sunday",
-  role: "Software Developer",
-  focus: [
-    "AI",
-    "Full-Stack",
-    "Mobile",
-    "Data"
+  builds: [
+    "Business Websites",
+    "Web & Mobile Apps",
+    "AI Solutions",
+    "Data Products"
   ],
-  build: true
+  focus: "Solving real problems"
 };`}</pre>
           </div>
         </div>
@@ -241,52 +273,31 @@ export default function Home() {
       <section id="about" className="section">
         <div className="section-heading">
           <p className="eyebrow">ABOUT ME</p>
-          <h2>Building technology with purpose.</h2>
+          <h2>Technology built with purpose.</h2>
         </div>
-
         <div className="about-grid">
           <div>
             <p className="large-text">
-              I&apos;m <strong>Solomon Sunday Ele-ojo</strong>, an AI-powered
-              software developer, full-stack web and mobile developer, and data
-              scientist based in Lokoja, Kogi State, Nigeria.
+              I&apos;m <strong>Solomon Sunday Ele-ojo</strong>, an AI-powered software developer,
+              full-stack web and mobile developer, and data science practitioner based in Nigeria.
             </p>
-
             <p>
-              My background in Physics gives me a strong foundation in
-              analytical thinking, mathematics, scientific problem solving and
-              research. I combine that foundation with software engineering,
-              artificial intelligence and data science to develop useful
-              digital products.
+              I hold a B.Sc. in Physics. My scientific background supports analytical thinking,
+              mathematical reasoning and structured problem-solving. I apply those skills to software
+              engineering, AI, data analysis and technology products.
             </p>
-
             <p>
-              I enjoy building systems from idea to implementation — from
-              backend APIs and databases to responsive websites, Flutter
-              applications, AI tools and data-driven solutions.
+              In 2026, I worked across client software, e-commerce, business websites, Flutter apps,
+              backend APIs, database systems, AI prototypes, renewable-energy software concepts and
+              data analytics. I also build through my company, Technovate Global Solutions Limited.
             </p>
           </div>
-
           <div className="info-card">
-            <div>
-              <span>Education</span>
-              <strong>B.Sc. Physics</strong>
-            </div>
-
-            <div>
-              <span>Location</span>
-              <strong>Lokoja, Nigeria</strong>
-            </div>
-
-            <div>
-              <span>Specialization</span>
-              <strong>AI & Software Development</strong>
-            </div>
-
-            <div>
-              <span>Availability</span>
-              <strong>Open to Opportunities</strong>
-            </div>
+            <div><span>Education</span><strong>B.Sc. Physics</strong></div>
+            <div><span>Base</span><strong>Nigeria</strong></div>
+            <div><span>Company</span><strong>Technovate Global Solutions</strong></div>
+            <div><span>Focus</span><strong>Software, AI & Data</strong></div>
+            <div><span>Availability</span><strong>Open to Projects & Opportunities</strong></div>
           </div>
         </div>
       </section>
@@ -294,63 +305,40 @@ export default function Home() {
       <section id="skills" className="section section-dark">
         <div className="section-heading">
           <p className="eyebrow">TECHNICAL SKILLS</p>
-          <h2>Tools I use to build.</h2>
+          <h2>Tools and technologies.</h2>
         </div>
-
         <div className="skills-grid">
-          {skills.map((skill) => (
-            <div className="skill" key={skill}>
-              {skill}
-            </div>
-          ))}
+          {skills.map((skill) => <div className="skill" key={skill}>{skill}</div>)}
         </div>
       </section>
 
       <section id="projects" className="section">
         <div className="section-heading">
-          <p className="eyebrow">FEATURED PROJECTS</p>
-          <h2>Selected work.</h2>
+          <p className="eyebrow">2026 PROJECT PORTFOLIO</p>
+          <h2>Selected work and experiments.</h2>
           <p>
-            A selection of software, AI, mobile and data projects I&apos;ve
-            worked on.
+            A broader view of my 2026 work. Project labels distinguish deployed components,
+            active development, prototypes, and learning projects.
           </p>
         </div>
-
         <div className="projects-grid">
           {projects.map((project, index) => (
             <article className="project-card" key={project.title}>
               <div className="project-top">
-                <span className="project-number">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="project-category">
-                  {project.category}
-                </span>
+                <span className="project-number">{String(index + 1).padStart(2, "0")}</span>
+                <span className="project-category">{project.category}</span>
               </div>
-
               <h3>{project.title}</h3>
-
               <p>{project.description}</p>
-
               <div className="tags">
-                {project.tags.map((tag) => (
-                  <span key={tag}>{tag}</span>
-                ))}
+                {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
               </div>
-
               {project.available ? (
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="project-link"
-                >
+                <a href={project.link} target="_blank" rel="noreferrer" className="project-link">
                   View on GitHub ↗
                 </a>
               ) : (
-                <span className="project-link project-link-disabled">
-                  Project in development
-                </span>
+                <span className="project-link project-link-disabled">{project.status}</span>
               )}
             </article>
           ))}
@@ -360,16 +348,14 @@ export default function Home() {
       <section id="services" className="section section-dark">
         <div className="section-heading">
           <p className="eyebrow">SERVICES</p>
-          <h2>How I can help.</h2>
+          <h2>Digital solutions for real needs.</h2>
+          <p>From a business website to a custom application, I can help take an idea into a working product.</p>
         </div>
-
         <div className="services-grid">
           {services.map((service) => (
             <div className="service-card" key={service.number}>
               <div className="service-icon">{service.number}</div>
-
               <h3>{service.title}</h3>
-
               <p>{service.description}</p>
             </div>
           ))}
@@ -379,35 +365,28 @@ export default function Home() {
       <section className="section experience-section">
         <div className="section-heading">
           <p className="eyebrow">BACKGROUND</p>
-          <h2>Technology meets science.</h2>
+          <h2>Science, engineering and software.</h2>
         </div>
-
         <div className="timeline">
           <div className="timeline-item">
             <span>Education</span>
             <h3>B.Sc. Physics</h3>
-            <p>
-              Built a strong foundation in mathematics, scientific computing,
-              analytical reasoning, modelling and research.
-            </p>
+            <p>Scientific reasoning, mathematics, analytical methods and research foundations.</p>
           </div>
-
           <div className="timeline-item">
-            <span>Experience</span>
+            <span>Technical Experience</span>
             <h3>Kogi State Broadcasting Corporation</h3>
-            <p>
-              Engineering-focused industrial experience involving technical
-              systems, electronics, technology and practical problem solving.
-            </p>
+            <p>Industrial experience with the Engineering Department, supporting practical technical learning.</p>
           </div>
-
           <div className="timeline-item">
-            <span>Current Focus</span>
-            <h3>AI, Software & Data</h3>
-            <p>
-              Developing full-stack applications, mobile products, AI
-              solutions, data projects and technology-driven business ideas.
-            </p>
+            <span>Entrepreneurship</span>
+            <h3>Technovate Global Solutions Limited</h3>
+            <p>Building digital services across software development and AI, data and IT consulting, solar and electrical services, and procurement.</p>
+          </div>
+          <div className="timeline-item">
+            <span>2026 — Current Focus</span>
+            <h3>Full-Stack Development, AI & Data</h3>
+            <p>Developing client systems, business applications, mobile products, AI prototypes and data projects.</p>
           </div>
         </div>
       </section>
@@ -415,46 +394,17 @@ export default function Home() {
       <section id="contact" className="contact-section">
         <div className="contact-content">
           <p className="eyebrow">LET&apos;S WORK TOGETHER</p>
-
-          <h2>
-            Have an idea?
-            <br />
-            Let&apos;s build it.
-          </h2>
-
+          <h2>Have a business need or an idea?<br />Let&apos;s build it.</h2>
           <p>
-            I&apos;m available for software development, AI, data science,
-            mobile applications, backend development, freelance projects and
-            technology collaborations.
+            Contact me about a business website, online store, custom management system,
+            mobile app, AI solution, data project or technical collaboration.
           </p>
-
-          <a
-            href="mailto:sundaysolomoneleojo@gmail.com"
-            className="button primary"
-          >
-            Start a Conversation
-          </a>
-
+          <a href={`mailto:${socialLinks.email}`} className="button primary">Start a Conversation</a>
           <div className="contact-links">
-            <a href="mailto:sundaysolomoneleojo@gmail.com">
-              sundaysolomoneleojo@gmail.com
-            </a>
-
-            <a
-              href="https://github.com/Sirsolo-coder"
-              target="_blank"
-              rel="noreferrer"
-            >
-              GitHub
-            </a>
-
-            <a
-              href="https://linkedin.com/in/sunday-solomon-ele-ojo-569688380"
-              target="_blank"
-              rel="noreferrer"
-            >
-              LinkedIn
-            </a>
+            <a href={`mailto:${socialLinks.email}`}>{socialLinks.email}</a>
+            <a href={socialLinks.github} target="_blank" rel="noreferrer">GitHub</a>
+            <a href={socialLinks.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href={socialLinks.facebook} target="_blank" rel="noreferrer">Facebook</a>
           </div>
         </div>
       </section>
